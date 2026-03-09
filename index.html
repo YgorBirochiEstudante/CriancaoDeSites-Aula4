@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 4 - Tabelas</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #f2f2f2;
+            text-align: center;
+        }
+    </style>
+
+</head>
+
+<body>
+    <table>
+        <!-- tr represta linhas da tabela -->
+        <tr>
+            <!-- th representa coluna de cabeçalho da tabela -->
+            <th>Nome</th>
+            <th>Idade</th>
+            <th>Profissão</th>
+        </tr>
+        <tr>
+            <!-- td representa células de dados da tabela -->
+            <td>João</td>
+            <td>25</td>
+            <td>Engenheiro</td>
+        </tr>
+        <tr>
+            <!-- td representa células de dados da tabela -->
+            <td>Ygor</td>
+            <td>18</td>
+            <td>Engenheiro</td>
+        </tr>
+        <tr>
+            <!-- td representa células de dados da tabela -->
+            <td>Cleber</td>
+            <td>22</td>
+            <td>Engenheiro</td>
+        </tr>
+        <tr>
+            <!-- td representa células de dados da tabela -->
+            <td>José</td>
+            <td>30</td>
+            <td>Engenheiro</td>
+        </tr>
+    </table>
+    <br><br><br><br><br><br><br>
+    <table>
+        <!-- tr represta linhas da tabela -->
+        <tr>
+            <!-- Colspan representa células que se estendem por múltiplas colunas -->
+            <th colspan="2">Boletim matemática</th>
+        </tr>
+        <tr>
+            <th>Nome</th>
+            <th>Nota</th>
+        </tr>
+        <tr>
+            <td>Ygor</td>
+            <td>Aprovado</td>
+        </tr>
+        <tr>
+            <td>Cleber</td>
+            <td>Reprovado</td>
+        </tr>
+        <tr>
+            <!-- Rowspan representa células que se estendem por múltiplas linhas -->
+            <td>José</td>
+            <td rowspan="2">Reprovado</td>
+        </tr>
+
+        <tr>
+            <!-- Como a linha de cima tem uma celula que ocupa 2 linhas, essa linha já tem uma coluna reservada para ela, então não será possível ter 2 colunas -->
+            <td>Cleber</td>
+        </tr>
+    </table>
+    <br><br><br><br><br><br><br>
+    <table>
+        <tr>
+            <td rowspan="2" colspan="2"></td>
+            <td colspan="2">Deflexão de correias usadas</td>
+            <td colspan="2" rowspan="2">Deflexão estabelcida para correias novas</td>
+        </tr>
+        <tr>
+            <td>Limite</td>
+            <td>Deflexão de ajustes</td>
+        </tr>
+        <tr>
+            <td colspan="2"> Alternador</td>
+            <td>Modelo sem AC</td>
+            <td>Modelos com AC</td>
+            <td>10mm</td>
+            <td>5-7mm</td>
+            <td>12mm</td>
+            <td>6-8mm</td>
+            <td colspan="2">5-7mm</td>
+        </tr>
+        <tr>
+            <td rowspan="2" colspan="2">Bomba de óleo para transmissão de energia</td>
+            <td>12mm</td>
+            <td>6-8mm</td>
+            <td colspan="2">5-7mm</td>
+        </tr>
+    </table>
+</body>
+
+</html>
